@@ -91,7 +91,7 @@ function initMap() {
   }
   async function fetchBinsJSON() {
     // UPDATED: New EFNE-DC Google Sheet ID and API key
-    const response = await fetch('https://sheets.googleapis.com/v4/spreadsheets/1uJhrXArnexREGFZffS8diaALPPJWuDDpvXKl8ZbRoSk/values/Bins/?alt=json&key=AIzaSyB069MGlWg6e6XLtu-ZuOSlSs4jO3asfUA');
+    const response = await fetch('https://sheets.googleapis.com/v4/spreadsheets/18Szd9ISs1X_Sp7YhCqLEPPvlWxKOg2DZTCt_zXKn_6k/values/Bins/?alt=json&key=AIzaSyB069MGlWg6e6XLtu-ZuOSlSs4jO3asfUA');
     const bins = await response.json();
     return bins;
   }
@@ -144,7 +144,7 @@ function initMap() {
           // UPDATED: Pin images now served from EFNE-DC hosting — update this URL
           // once you've uploaded the pin images to your new hosting location.
           // Current format: pin-{category}-1.0.0.webp (categories: bin, attended-bin, headquarter)
-          url: feature.getProperty('category') === 'headquarter' ? 'https://cdn.prod.website-files.com/6610644585e72cfcf08cb21c/6a1619ed58af98621320e6fc_PinHeadquarter.webp' : feature.getProperty('category') === 'attended-bin' ? 'https://cdn.prod.website-files.com/6610644585e72cfcf08cb21c/6a1619ed75a88813d5b5ea1b_AttendedBin.webp' : 'https://cdn.prod.website-files.com/6610644585e72cfcf08cb21c/6a1619ed189933791e0fcb8c_PinBin.webp',`,
+          url: feature.getProperty('category') === 'headquarter' ? 'https://cdn.prod.website-files.com/6610644585e72cfcf08cb21c/6a1619ed58af98621320e6fc_PinHeadquarter.webp' : feature.getProperty('category') === 'attended-bin' ? 'https://cdn.prod.website-files.com/6610644585e72cfcf08cb21c/6a1619ed75a88813d5b5ea1b_AttendedBin.webp' : 'https://cdn.prod.website-files.com/6610644585e72cfcf08cb21c/6a1619ed189933791e0fcb8c_PinBin.webp',
           scaledSize: new google.maps.Size(32, 38),
         },
       };
