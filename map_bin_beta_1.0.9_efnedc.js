@@ -144,7 +144,7 @@ function initMap() {
           // UPDATED: Pin images now served from EFNE-DC hosting — update this URL
           // once you've uploaded the pin images to your new hosting location.
           // Current format: pin-{category}-1.0.0.webp (categories: bin, attended-bin, headquarter)
-          url: `https://cdn.altosagency.com/epilepsynewengland/img/pin-${feature.getProperty('category')}-1.0.0.webp`,
+          url: feature.getProperty('category') === 'headquarter' ? 'https://cdn.prod.website-files.com/6610644585e72cfcf08cb21c/6a1619ed58af98621320e6fc_PinHeadquarter.webp' : feature.getProperty('category') === 'attended-bin' ? 'https://cdn.prod.website-files.com/6610644585e72cfcf08cb21c/6a1619ed75a88813d5b5ea1b_AttendedBin.webp' : 'https://cdn.prod.website-files.com/6610644585e72cfcf08cb21c/6a1619ed189933791e0fcb8c_PinBin.webp',`,
           scaledSize: new google.maps.Size(32, 38),
         },
       };
