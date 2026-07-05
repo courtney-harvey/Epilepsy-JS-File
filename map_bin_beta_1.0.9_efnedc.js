@@ -123,7 +123,7 @@ function initMap() {
 
   //import attended,headquarter and bin locations from api google sheet
   async function fetchBinsJSON() {
-    const response = await fetch('https://sheets.googleapis.com/v4/spreadsheets/18Szd9ISs1X_Sp7YhCqLEPPvlWxKOg2DZTCt_zXKn_6k/values/Bins/?alt=json&key=AIzaSyBEBqQPGilV8eSjBBhbrqoHVzcWy8n-o7M');
+    const response = await fetch('https://sheets.googleapis.com/v4/spreadsheets/18Szd9ISs1X_Sp7YhCqLEPPvlWxKOg2DZTCt_zXKn_6k/values/Bins/?alt=json&key=AIzaSyB069MGlWg6e6XLtu-ZuOSlSs4jO3asfUA');
     // const response = await fetch('https://sheets.googleapis.com/v4/spreadsheets/1id9uYz_JaBZBpOILocKcZjOvLC6T_ym_jjTQQrfHxL0/values/Bins/?alt=json&key=AIzaSyDrglWCKNHpXsjQ6iXOTWA_Bxu2AnUGfwo');
     // const response = await fetch('https://docs.google.com/spreadsheets/d/1id9uYz_JaBZBpOILocKcZjOvLC6T_ym_jjTQQrfHxL0/gviz/tq?tqx=out:json&tq&gid=0&key=AIzaSyDrglWCKNHpXsjQ6iXOTWA_Bxu2AnUGfwo');
 
